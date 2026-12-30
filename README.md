@@ -29,10 +29,6 @@ This port runs natively on the PS4 hardware using the open-source **OpenOrbis PS
 
 1. **Boot time is long with a black screen:**  
    During startup, the console displays a black screen while engine assets and systems initialize. Work is actively in progress to optimize startup times. This does not impact gameplay or in-game performance once loaded.
-2. **Online play is not enabled:**  
-   Online multiplayer / matchmaking services are currently disabled in this build.
-3. **LAN play with nearby devices not working:**  
-   While local multiplayer with multiple DualShock 4 controllers on the same console is fully working, local network (LAN) play with nearby devices is currently not functioning.
 
 ---
 
@@ -42,28 +38,12 @@ To run this homebrew on your PlayStation 4, you will need:
 
 1. **Jailbroken PS4 Console** running **GoldHEN** (tested and verified on PS4 firmware up to **13.52** / **11.00**).
 2. **PS4-Xplorer** or an active **FTP client** (e.g., FileZilla) connected to your PS4.
-3. **Required System Shaders & GLES Libraries (`.sprx`):**  
-   The port links against Piglet and Shader Compiler runtime modules. Ensure the following two files exist on your PS4's internal storage:
-   - `/data/self/system/common/lib/libScePigletv2VSH.sprx`
-   - `/data/self/system/common/lib/libSceShaccVSH.sprx`
-
-> [!IMPORTANT]
-> If these `.sprx` libraries are missing from `/data/self/system/common/lib/`, the game will fail to launch or crash back to the PlayStation home menu. Most homebrew GLES games require these same two files. You can copy them to `/data/self/system/common/lib/` using PS4-Xplorer or GoldHEN FTP.
 
 ---
 
 ## 🚀 Installation Guide
 
-### Step 1: Place Required SPRX Libraries
-1. Open **PS4-Xplorer** or connect to your console via **GoldHEN FTP** (IP: console IP, Port: `2121` or `1337`).
-2. Navigate to the directory:
-   ```text
-   /data/self/system/common/lib/
-   ```
-   *(Create the subdirectories if they do not already exist).*
-3. Copy both `libScePigletv2VSH.sprx` and `libSceShaccVSH.sprx` into that directory.
-
-### Step 2: Install the Game Package (PKG)
+### Step 1: Install the Game Package (PKG)
 1. Download the latest **`IV0000-BOMB00001_00-BALLISTICAPS4000.pkg`** from the [Releases](https://github.com/imayushsaini/bs4ps/releases) page.
 2. Copy the `.pkg` file to the root of an exFAT/FAT32 USB drive or transfer it to `/data/pkg/` on the PS4.
 3. On your PS4, go to **Settings** -> **GoldHEN** -> **Package Installer**.
